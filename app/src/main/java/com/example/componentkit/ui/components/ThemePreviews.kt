@@ -73,6 +73,20 @@ private fun StatusChipPreview() {
 
 @ThemePreviews
 @Composable
+private fun KitRatingBarPreview() {
+    AppTheme(dynamicColor = false) {
+        Surface {
+            Column(Modifier.padding(16.dp)) {
+                KitRatingBar(rating = 0, onRatingChange = {})
+                KitRatingBar(rating = 3, onRatingChange = {})
+                KitRatingBar(rating = 5, onRatingChange = {})
+            }
+        }
+    }
+}
+
+@ThemePreviews
+@Composable
 private fun KitCardPreview() {
     AppTheme(dynamicColor = false) {
         Surface {
